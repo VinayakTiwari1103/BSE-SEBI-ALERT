@@ -153,3 +153,5 @@ Nov 05, 2026::Framework for net settlement of funds for transactions undertaken 
 Nov 05, 2026::Revision of limits relating to requirement of underlying exposure for currency derivatives contracts
 Nov 11, 2026::Reporting requirement under Foreign Account Tax Compliance Act (FATCA) and Common Reporting Standard (CRS) revised through Income-Tax Act, 2025 read with Income-Tax Rules, 2026
 Nov 17, 2026::Review of Margin Framework for Commodity Derivatives Segment
+Nov 25, 2026::Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024
+Nov 25, 2026::Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies
