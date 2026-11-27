@@ -155,3 +155,4 @@ Nov 11, 2026::Reporting requirement under Foreign Account Tax Compliance Act (FA
 Nov 17, 2026::Review of Margin Framework for Commodity Derivatives Segment
 Nov 25, 2026::Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024
 Nov 25, 2026::Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies
+Nov 27, 2026::FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)
