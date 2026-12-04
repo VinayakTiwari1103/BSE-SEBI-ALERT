@@ -157,3 +157,6 @@ Nov 25, 2026::Half-yearly review of -Significant Indices- under SEBI (Index Prov
 Nov 25, 2026::Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies
 Nov 27, 2026::FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)
 Dec 01, 2026::Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)
+Dec 03, 2026::Review of Framework related to exit offer in case of change in sponsor for REITs​
+Dec 03, 2026::Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs
+Dec 03, 2026::Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)
