@@ -161,3 +161,5 @@ Dec 03, 2026::Review of Framework related to exit offer in case of change in spo
 Dec 03, 2026::Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs
 Dec 03, 2026::Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)
 Dec 09, 2026::Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.
+Dec 15, 2026::Review of Periodic Reporting format for Credit Rating Agencies
+Dec 15, 2026::Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs
