@@ -163,3 +163,4 @@ Dec 03, 2026::Additional measures to strengthen Business Continuity Plan (BCP) a
 Dec 09, 2026::Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.
 Dec 15, 2026::Review of Periodic Reporting format for Credit Rating Agencies
 Dec 15, 2026::Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs
+Dec 16, 2026::Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments
