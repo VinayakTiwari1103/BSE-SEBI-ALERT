@@ -164,3 +164,4 @@ Dec 09, 2026::Extension of timelines for compliance with the implementation of S
 Dec 15, 2026::Review of Periodic Reporting format for Credit Rating Agencies
 Dec 15, 2026::Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs
 Dec 16, 2026::Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments
+Dec 18, 2026::Common Advertisement Code for Specified SEBI Regulated Entities
